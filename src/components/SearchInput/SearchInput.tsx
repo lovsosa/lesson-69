@@ -2,12 +2,14 @@ import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { searchShows } from '../../pages/SearchPage/SearchPageSlicer';
 import type { RootState, AppDispatch } from '../../app/store';
+import Autocomplete from '../Autocomplete/Autocomplete';
 import './SearchInput.css';
 
 const SearchInput = () => {
   const [query, setQuery] = useState('');
+  const [open, setOpen] = useState(false);
   const dispatch = useDispatch<AppDispatch>();
-  const { loading, error } = useSelector((state: RootState) => state.search);
+  const { shows, loading, error } = useSelector((state: RootState) => state.search);
 
   useEffect(() => {
     const withoutSpaces = query.trim();
@@ -32,9 +34,13 @@ const SearchInput = () => {
           value={query}
           onChange={(event) => {
             setQuery(event.target.value);
+            setOpen(true);
           }}
         />
 
+        {open && query.trim().length >= 3 && (
+          <Autocomplete items={shows} onSelect={() => setOpen(false)} />
+        )}
       </div>
 
       {loading && <p>Loading...</p>}

@@ -1,0 +1,21 @@
+.autocomplete {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  margin-top: 4px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.autocompleteItem {
+  display: block;
+  padding: 8px 12px;
+  font-size: 15px;
+  color: #333;
+  text-decoration: none;
+}
