@@ -6,8 +6,8 @@
 }
 
 .showImage {
-  width: 200px;
-  height: auto;
+  width: 250px;
+  height: 370px;
   flex-shrink: 0;
   object-fit: cover;
   border-radius: 4px;

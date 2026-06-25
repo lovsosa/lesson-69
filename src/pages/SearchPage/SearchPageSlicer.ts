@@ -1,5 +1,5 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
-import { BASE_URL } from '../../consts';
+import { BASE_URL, SEARCH_URL } from '../../consts';
 
 export interface Show {
   id: number;
@@ -30,7 +30,9 @@ const initialState: SearchState = {
 export const searchShows = createAsyncThunk(
   'search/searchShows',
   async (query: string) => {
-    const response = await fetch(`${BASE_URL}${encodeURIComponent(query)}`);
+    const response = await fetch(
+      `${BASE_URL}${SEARCH_URL}${encodeURIComponent(query)}`,
+    );
 
     if (!response.ok) {
       throw new Error('error');
