@@ -1,0 +1,27 @@
+.show {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  text-align: left;
+}
+
+.showImage {
+  width: 120px;
+  border-radius: 4px;
+}
+
+.showTitle {
+  margin: 0 0 8px;
+}
+
+.showRow {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.showSummary {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #333;
+}

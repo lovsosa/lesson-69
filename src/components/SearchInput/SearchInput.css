@@ -1,0 +1,20 @@
+.searchInput {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.searchInputField {
+  position: relative;
+}
+
+.searchInputControl {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 15px;
+  color: #333;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}

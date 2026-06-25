@@ -1,0 +1,14 @@
+.layout {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.layoutHeader {
+  padding: 24px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.layoutMain {
+  padding: 24px 0;
+}
