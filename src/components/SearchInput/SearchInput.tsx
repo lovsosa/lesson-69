@@ -36,6 +36,10 @@ const SearchInput = () => {
             setQuery(event.target.value);
             setOpen(true);
           }}
+          onFocus={() => setOpen(true)}
+          onBlur={() => {
+            setTimeout(() => setOpen(false), 150);
+          }}
         />
 
         {open && query.trim().length >= 3 && (
